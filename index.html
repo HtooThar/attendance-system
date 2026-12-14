@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Aung Htoo Thar - Java、MySQLを学び、Web・ソフトウェア開発職を目指すポートフォリオ">
+<title>Aung Htoo Thar | Portfolio</title>
+<style>
+:root{--bg:#0b1020;--panel:#121a2e;--panel2:#17223a;--text:#edf2ff;--muted:#aab6d0;--line:#293653;--accent:#71d5ff;--accent2:#8d9cff;--white:#fff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(circle at 80% 0%,#1a2b4c 0,transparent 32%),var(--bg);color:var(--text);font-family:Inter,"Noto Sans JP","Yu Gothic",Meiryo,sans-serif;line-height:1.75}
+a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}.wrap{width:min(1080px,90%);margin:auto}
+header{position:sticky;top:0;z-index:10;background:#0b1020eF;border-bottom:1px solid var(--line);backdrop-filter:blur(12px)}
+nav{height:68px;display:flex;align-items:center;justify-content:space-between}.brand{font-weight:800;letter-spacing:.04em;color:var(--white)}.navlinks{display:flex;gap:22px;font-size:.9rem}.navlinks a{color:var(--muted)}
+.hero{padding:92px 0 76px;display:grid;grid-template-columns:1.4fr .8fr;gap:50px;align-items:center}.eyebrow{color:var(--accent);font-weight:700;letter-spacing:.15em;font-size:.82rem}.hero h1{font-size:clamp(2.5rem,6vw,4.5rem);line-height:1.12;margin:14px 0}.hero h1 span{color:var(--accent)}.lead{color:var(--muted);font-size:1.08rem;max-width:650px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.btn{display:inline-block;padding:11px 18px;border-radius:10px;border:1px solid var(--line);font-weight:700}.btn.primary{background:linear-gradient(110deg,var(--accent),var(--accent2));color:#08101e;border:0}.hero-card,.card{background:linear-gradient(145deg,#17233b,#10182a);border:1px solid var(--line);border-radius:18px;padding:25px;box-shadow:0 18px 50px #0002}.hero-card .initial{width:76px;height:76px;border-radius:20px;background:linear-gradient(135deg,var(--accent),var(--accent2));display:grid;place-items:center;color:#08101e;font-size:1.8rem;font-weight:900;margin-bottom:20px}.hero-card p{margin:7px 0;color:var(--muted)}.hero-card strong{color:var(--text)}
+section{padding:45px 0}.section-head{margin-bottom:24px}.section-head .eyebrow{font-size:.75rem}.section-head h2{font-size:2rem;margin:4px 0}.section-head p{color:var(--muted);margin:0}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}.card h3{margin:0 0 8px;font-size:1.12rem}.card p{margin:7px 0;color:var(--muted)}.tags{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}.tag{font-size:.78rem;color:#c9eaff;border:1px solid #35506e;background:#152a40;padding:4px 9px;border-radius:999px}
+.project{border:1px solid #36506e;background:linear-gradient(135deg,#172743,#111a2c);border-radius:20px;padding:28px}.project-top{display:flex;justify-content:space-between;gap:15px;align-items:start;flex-wrap:wrap}.project h3{font-size:1.5rem;margin:0}.project .sub{color:var(--accent);font-size:.9rem;font-weight:700}.project ul{color:var(--muted);padding-left:22px}.project li{margin:5px 0}.note{font-size:.9rem;color:var(--muted);border-left:3px solid var(--accent2);padding:10px 14px;background:#111b30;border-radius:0 8px 8px 0;margin-top:18px}
+.timeline{display:grid;gap:14px}.item{display:grid;grid-template-columns:155px 1fr;gap:20px;padding:18px 20px;border:1px solid var(--line);border-radius:14px;background:#111a2c}.date{color:var(--accent);font-weight:700}.item h3{margin:0;font-size:1.02rem}.item p{margin:4px 0;color:var(--muted)}
+.skill-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.skill{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:14px}.skill strong{display:block}.skill small{color:var(--muted)}
+.contact{display:flex;align-items:center;justify-content:space-between;gap:25px;flex-wrap:wrap}.contact p{color:var(--muted);max-width:620px}
+footer{border-top:1px solid var(--line);padding:25px 0;color:var(--muted);font-size:.85rem;margin-top:45px}
+@media(max-width:760px){.hero{grid-template-columns:1fr;padding:65px 0 45px;gap:25px}.navlinks{gap:10px;font-size:.78rem}.grid{grid-template-columns:1fr}.skill-grid{grid-template-columns:repeat(2,1fr)}.item{grid-template-columns:1fr;gap:4px}.hero-card{max-width:480px}}
+@media(max-width:430px){.navlinks a:nth-child(2){display:none}.navlinks{gap:12px}.skill-grid{grid-template-columns:1fr 1fr}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><nav>
+<a class="brand" href="#top">HTOO THAR<span style="color:var(--accent)">.</span></a>
+<div class="navlinks"><a href="#about">プロフィール</a><a href="#skills">スキル</a><a href="#projects">制作実績</a><a href="#career">学歴・経験</a><a href="#contact">Contact</a></div>
+</nav></div></header>
+<main id="top" class="wrap">
+<section class="hero">
+<div>
+<div class="eyebrow">PORTFOLIO / SOFTWARE & WEB DEVELOPMENT</div>
+<h1>AUNG HTOO<br><span>THAR</span></h1>
+<p class="lead">Java・MySQLを中心にプログラミングとシステム開発を学んできました。これまでの学習経験と日本での実務経験を活かし、開発チームの一員として成長していくことを目指しています。</p>
+<div class="actions"><a class="btn primary" href="#projects">制作実績を見る</a><a class="btn" href="https://github.com/HtooThar" target="_blank" rel="noopener">GitHub を見る ↗</a></div>
+</div>
+<aside class="hero-card">
+<div class="initial">HT</div>
+<h2 style="margin:0">Aung Htoo Thar</h2>
+<p>IT・Webエンジニア職を希望</p>
+<p><strong>日本語：</strong> JLPT N2</p>
+<p><strong>開発：</strong> Java / MySQL / JDBC</p>
+<p><strong>GitHub：</strong> <a href="https://github.com/HtooThar" target="_blank" rel="noopener">@HtooThar</a></p>
+</aside>
+</section>
+
+<section id="about">
+<div class="section-head"><div class="eyebrow">01 / ABOUT</div><h2>プロフィール</h2><p>学び続ける姿勢と、現場で培った責任感を大切にしています。</p></div>
+<div class="card">
+<p>大学ではメディア情報を専攻し、専門学校ではIT・プログラミングを学びました。Javaによるアプリケーション作成、MySQLを使ったデータベース操作などの学習に取り組み、GitHubで制作物を公開しています。</p>
+<p>日本での接客・店舗業務を通じて、正確さ、時間管理、チームワーク、お客様に合わせた対応を身につけました。今後はIT分野で実務経験を積み、基礎を大切にしながら技術力を高めていきたいと考えています。</p>
+</div>
+</section>
+
+<section id="skills">
+<div class="section-head"><div class="eyebrow">02 / TECHNICAL SKILLS</div><h2>技術・スキル</h2><p>学習・使用経験のある技術です。実務経験の有無は面接時に正確に説明します。</p></div>
+<div class="skill-grid">
+<div class="skill"><strong>Java</strong><small>オブジェクト指向 / JDBC</small></div>
+<div class="skill"><strong>MySQL / SQL</strong><small>データベース接続・基本操作</small></div>
+<div class="skill"><strong>HTML / CSS</strong><small>Webページ制作の基礎</small></div>
+<div class="skill"><strong>JavaScript</strong><small>基本文法・Webの基礎</small></div>
+<div class="skill"><strong>Python</strong><small>プログラミング基礎</small></div>
+<div class="skill"><strong>PHP</strong><small>Web開発の学習経験</small></div>
+<div class="skill"><strong>Linux</strong><small>OS・コマンド操作の学習</small></div>
+<div class="skill"><strong>Git / GitHub</strong><small>ソースコード管理・公開</small></div>
+</div>
+</section>
+
+<section id="projects">
+<div class="section-head"><div class="eyebrow">03 / PROJECTS</div><h2>制作実績</h2><p>学習課題として作成したシステムです。</p></div>
+<article class="project">
+<div class="project-top"><div><div class="sub">JAVA · MYSQL · JDBC · CLI</div><h3>出席管理システム</h3></div><a class="btn primary" href="https://github.com/HtooThar/attendance-system" target="_blank" rel="noopener">ソースコード ↗</a></div>
+<p>JavaとMySQLを使用し、ユーザー認証と出席記録を管理するコマンドライン形式のアプリケーションです。</p>
+<h4>主な機能</h4>
+<ul>
+<li>ユーザー登録機能</li>
+<li>登録済みユーザーのログイン機能</li>
+<li>操作時の日時を使った出席記録の保存</li>
+<li>登録された出席データの一覧表示</li>
+<li>JDBCによるMySQLデータベース接続</li>
+</ul>
+<h4>担当・学習した内容</h4>
+<ul>
+<li>Javaのクラス分割と処理の整理</li>
+<li>データベース接続処理の実装</li>
+<li>ユーザー情報・出席情報の登録と取得</li>
+</ul>
+<div class="tags"><span class="tag">Java</span><span class="tag">MySQL</span><span class="tag">JDBC</span><span class="tag">OOP</span><span class="tag">CLI</span></div>
+<div class="note">今後の改善予定：パスワードのハッシュ化、入力値検証の強化、GUIまたはWeb画面の追加、出席データのCSV出力。</div>
+</article>
+</section>
+
+<section id="career">
+<div class="section-head"><div class="eyebrow">04 / EDUCATION & EXPERIENCE</div><h2>学歴・経験</h2><p>IT分野の学習と、日本での職務経験。</p></div>
+<div class="timeline">
+<div class="item"><div class="date">2021年〜2023年</div><div><h3>駿河台大学 メディア情報学部</h3><p>メディア情報分野を専攻。2023年3月卒業。</p></div></div>
+<div class="item"><div class="date">2019年〜2021年</div><div><h3>駿河電子情報＆ビジネス専門学校 ITエキスパート科</h3><p>IT・プログラミングを学習。専門士（工業専門課程）取得。</p></div></div>
+<div class="item"><div class="date">2017年〜2019年</div><div><h3>日本語学校</h3><p>進学課程で日本語を学習。</p></div></div>
+<div class="item"><div class="date">2010年</div><div><h3>Government Technical Institute（Myanmar）</h3><p>Information Technology 分野を学習。</p></div></div>
+<div class="item"><div class="date">日本での職務経験</div><div><h3>コンビニエンスストアでの店舗業務</h3><p>接客、レジ、収納代行、商品管理、日常業務の確認など。正確さとチームワークを意識して勤務。</p></div></div>
+</div>
+</section>
+
+<section id="qualifications">
+<div class="section-head"><div class="eyebrow">05 / QUALIFICATIONS</div><h2>資格</h2></div>
+<div class="grid">
+<div class="card"><h3>日本語能力試験 JLPT N2</h3><p>日本語でのコミュニケーション・業務理解。</p></div>
+<div class="card"><h3>Javaプログラミング能力認定試験 3級</h3><p>Javaプログラミングの基礎知識。</p></div>
+<div class="card"><h3>専門士（工業専門課程）</h3><p>駿河電子情報＆ビジネス専門学校。</p></div>
+</div>
+</section>
+
+<section id="contact">
+<div class="section-head"><div class="eyebrow">06 / CONTACT</div><h2>Contact</h2></div>
+<div class="card contact"><div><h3 style="margin:0">ご覧いただきありがとうございます。</h3><p>これまで学んだ知識を活かし、IT分野で経験を積みながら成長していきたいと考えています。制作物や学習内容についてはGitHubをご覧ください。</p></div><a class="btn primary" href="https://github.com/HtooThar" target="_blank" rel="noopener">GitHub プロフィール ↗</a></div>
+</section>
+</main>
+<footer><div class="wrap">© 2026 Aung Htoo Thar · Portfolio</div></footer>
+</body>
+</html>
